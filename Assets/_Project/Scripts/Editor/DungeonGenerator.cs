@@ -39,7 +39,7 @@ namespace Ascend.Editor
         const string PostProcessPath = Root + "/ScriptableObjects/DungeonPostProcess.asset";
         const string ProfilePath = Root + "/ScriptableObjects/AscendProfile.asset";
         const string ScenePath = Root + "/Scenes/00_Dungeon.unity";
-        const string LinkPath = Root + "/Prefabs/Characters/LinkTotK.prefab";
+        const string LinkPath = Root + "/Prefabs/Characters/RuneApprentice.prefab";
         const string GizmosShaderPath = Root + "/Materials/Gizmos/GizmoOnTop.shader";
         const string EffectsShaderPath = Root + "/Materials/Effects/Effect.shader";
 
